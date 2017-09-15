@@ -10,7 +10,7 @@ BIND9 Server is used to provide this service
 * An authoritative DNS server answers requests from resolvers, using information about the domain names it is authoritative for.  You can provide DNS services on the Internet by installing this software on a server and giving it information about your domain names.
 * The external DNS servers are only authoritative servers and uses the internal DNS servers to resolve other IP addresses not in the scope of its authority.
 
-# Internal DHCP servers
+# Internal Dynamic Host Configuration Protocol servers
 * DHCP - dynamic host configuration protocol allows IP addresses to be dynamically assigned to hosts
 * ISC-DHCP is used to provide DHCP to the network
 * It is in the same server as the internal DNS service
