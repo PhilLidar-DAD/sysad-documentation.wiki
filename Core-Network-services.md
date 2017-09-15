@@ -20,3 +20,7 @@ BIND9 Server is used to provide this service
 * Nginx is used to provide virtual hosts and cache/proxy requests to individual services hosted internally.
 * Haproxy is used to handle incoming requests and terminate the SSL connections and  load-balance the incoming connections to the nginx reverse proxies.
 * Haproxy and nginx are installed in fail-over configuration using *keepalived* 
+
+# Internal proxy servers
+* Squid is used to provide internet access to LAN workstations and filter accessible websites
+* Haproxy is used in front of squid to load balance among squid-proxy cache instances.
