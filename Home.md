@@ -1,4 +1,4 @@
-Welcome to the sysad-documentation wiki!
+**This document contains the documentation of various setup procedures of the different services used in hosting and serving the LiDAR Data internally and externally.**
 
 # Introduction
 
@@ -11,5 +11,3 @@ The Program is one of the nine (9) components of the Nationwide Operational Asse
 “The PHiL-LIDAR 1 Program, an expansion of the DREAM Program, aims to produce 3-D flood and hazard maps for the 2/3 of the Philippine river systems. Aside from addressing disaster risk reduction and climate change adaptation, the resource information to be generated from this project will also be useful in providing the information requirements of various sectors in the country.”  (DREAM Website, 2017)
 
 The DREAM/PHIL-LIDAR 1 Program operates its own data center housed in the National Engineering Center of the University of the Philippines - Diliman. The data center is operated and maintained by the Systems Administrators of the Data Archiving and Distribution component of the program. The data center hosts PHIL-LIDAR 1’s LiDAR Portal for Archiving and Distribution or LiPAD, and the respective data portals of the PHIL-LiDAR 2 Program Projects.
-
-**This document contains the documentation of various setup procedures of the different services used in hosting and serving the LiDAR Data internally and externally.**
