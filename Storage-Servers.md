@@ -5,7 +5,9 @@
   * Two servers with five attached JBODs  each run the backup storage
   * Various pools with variable number of disks are used for storage.
 
+
   > “FreeNAS is an operating system that can be installed on virtually any hardware platform to share data over a network. FreeNAS is the simplest way to create a centralized and easily accessible place for your data. Use FreeNAS with ZFS to protect, store, backup, all of your data. FreeNAS is used everywhere, for the home, small business, and the enterprise. 
+
 
   > ZFS is an enterprise-ready open source file system, RAID controller, and volume manager with unprecedented flexibility and an uncompromising commitment to data integrity. It eliminates most, if not all of the shortcomings found in legacy file systems and hardware RAID devices. Once you go ZFS, you will never want to go back.” (http://www.freenas.org)
 
@@ -18,6 +20,7 @@
   * Ceph Monitors
   * 5 Ceph OSD VM
     * Each OSD VM is attached to at most 10-15 3 or 4TB spinning hard disk drives
+
 
    > “The power of Ceph can transform your organization’s IT infrastructure and your ability to manage vast amounts of data. If your organization runs applications with different storage interface needs, Ceph is for you! Ceph’s foundation is the Reliable Autonomic Distributed Object Store (RADOS), which provides your applications with object, block, and file system storage in a single unified storage cluster—making Ceph flexible, highly reliable and easy for you to manage.
 
